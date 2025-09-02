@@ -1,1 +1,4 @@
 docker-compose.override.yml
+BackupTask/backups/*.tar.gz
+BackupTask/restore/*.tar.gz
+!BackupTask/restore/backup.tar.gzを配置.txt

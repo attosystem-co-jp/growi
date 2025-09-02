@@ -5,8 +5,8 @@ services:
     build:
       context: .
       dockerfile: ./Dockerfile
-    ports:
-      - 127.0.0.1:3000:3000    # localhost only by default
+    # ports:
+    #   - 127.0.0.1:3000:3000    # localhost only by default
     links:
       - mongo:mongo
       - elasticsearch:elasticsearch
